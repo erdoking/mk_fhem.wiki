@@ -65,4 +65,7 @@ Welcome to the mk_fhem wiki!
 |    Luxtronik 2.0   |    counterHoursHeatPump    |                     |        |       X      |         X        |                     |
 |    Luxtronik 2.0   |     counterHoursHeating    |                     |        |       X      |         X        |                     |
 |    Luxtronik 2.0   |    counterHoursHotWater    |                     |        |       X      |         X        |                     |
+| XiaomiFlowerSens   |    fertility               |fertility            |        |       X      |         X        |                     |
+| XiaomiFlowerSens   |    lux                     |lux                  |   lx   |       X      |         X        |                     |
+| XiaomiFlowerSens   |    moisture                |moisture             |    %   |       X      |         X        |                     |
 |                    |                            |                     |        |              |                  |                     |
